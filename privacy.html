@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SkiCamera</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0d1117;
+      --surface: #161b22;
+      --accent:  #4f9cf9;
+      --text:    #e6edf3;
+      --muted:   #8b949e;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 40px;
+      background: rgba(13,17,23,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #21262d;
+    }
+    nav .logo {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+    }
+    nav a.nav-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    nav a.nav-link:hover { color: var(--text); }
+
+    .container {
+      max-width: 720px;
+      margin: 60px auto 100px;
+      padding: 0 24px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 36px 0 10px;
+      color: var(--text);
+    }
+    p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    ul {
+      margin: 8px 0 12px 20px;
+    }
+    ul li {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid #21262d;
+      padding: 30px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer span { font-size: 0.83rem; color: var(--muted); }
+    footer a { font-size: 0.83rem; color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      nav { padding: 16px 20px; }
+      footer { padding: 24px 20px; flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⛷ SkiCamera</a>
+    <a href="index.html" class="nav-link">← Back</a>
+  </nav>
+
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: March 2025</p>
+
+    <p>SkiCamera ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what information the app accesses and how it is used.</p>
+
+    <h2>Information We Do Not Collect</h2>
+    <p>SkiCamera does not collect, store, transmit, or share any personal information. Specifically:</p>
+    <ul>
+      <li>No account or sign-in is required.</li>
+      <li>No analytics or crash-reporting SDKs are included.</li>
+      <li>No usage data is sent to any server.</li>
+      <li>No advertising identifiers are accessed.</li>
+    </ul>
+
+    <h2>Camera Access</h2>
+    <p>SkiCamera requires access to your device's camera to function. The camera is used solely to capture video and perform real-time subject tracking on your device. Video is saved directly to your Camera Roll and is never uploaded or transmitted.</p>
+
+    <h2>On-Device Processing</h2>
+    <p>All subject detection, tracking, and zoom calculations are performed entirely on your device using Apple's CoreML framework. No video frames, images, or derived data are sent off-device.</p>
+
+    <h2>Microphone Access</h2>
+    <p>SkiCamera requests microphone access to record audio alongside video. Audio is captured only when you are actively recording and is saved to your Camera Roll as part of the video file.</p>
+
+    <h2>Photo Library Access</h2>
+    <p>SkiCamera saves recorded videos to your Camera Roll. This requires write access to your photo library. The app does not read or access any existing photos or videos in your library.</p>
+
+    <h2>Data Retention</h2>
+    <p>Because no data is collected or transmitted, there is nothing for us to retain or delete. Videos saved to your Camera Roll remain under your full control and can be deleted at any time through the Photos app.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>SkiCamera does not collect any information from anyone, including children under 13. The app is safe for use by all ages.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we update this privacy policy, the new version will be posted on this page with a revised date. Given that no data is collected, changes are unlikely.</p>
+
+    <h2>Contact</h2>
+    <p>If you have any questions about this privacy policy, please contact us at: <a href="mailto:support@skicamera.app">support@skicamera.app</a></p>
+  </div>
+
+  <footer>
+    <span>© 2025 SkiCamera</span>
+    <a href="index.html">Home</a>
+  </footer>
+
+</body>
+</html>
